@@ -1,0 +1,8 @@
+{
+  "name": "nodejs-project-inspector",
+  "version": "1.0.0",
+  "bin": {
+    "inspect": "./bin/inspect.js"
+  },
+  "type": "module"
+}
